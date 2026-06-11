@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>I'm Sorry Ram garu ❤️</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial, sans-serif;
+background:linear-gradient(135deg,#f75258,#fad0c4);
+text-align:center;
+overflow-x:hidden;
+}
+
+.container{
+padding:30px;
+max-width:1000px;
+margin:auto;
+}
+
+h1{
+font-size:60px;
+color:white;
+margin-bottom:20px;
+}
+
+.main-text{
+font-size:22px;
+color:black;
+max-width:900px;
+margin:auto;
+line-height:1.8;
+}
+
+.sticker-container{
+margin-top:30px;
+}
+
+.sticker-container img{
+width:220px;
+margin:10px;
+border-radius:20px;
+}
+
+.envelope-container{
+margin-top:30px;
+}
+
+.envelope{
+font-size:120px;
+cursor:pointer;
+display:inline-block;
+transition:0.3s;
+}
+
+.envelope:hover{
+transform:scale(1.1);
+}
+
+#envelopeText{
+color:white;
+font-size:32px;
+margin-top:10px;
+}
+
+#letterContent{
+display:none;
+background:rgba(255,255,255,0.2);
+padding:25px;
+border-radius:20px;
+max-width:700px;
+margin:30px auto;
+animation:fadeIn 1s ease;
+}
+
+.letter{
+font-size:26px;
+color:white;
+line-height:1.8;
+}
+
+.heart{
+position:fixed;
+color:red;
+font-size:25px;
+animation:float 6s linear infinite;
+pointer-events:none;
+}
+
+@keyframes float{
+0%{
+transform:translateY(100vh);
+opacity:1;
+}
+100%{
+transform:translateY(-120px);
+opacity:0;
+}
+}
+
+@keyframes fadeIn{
+from{
+opacity:0;
+transform:translateY(20px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+@media(max-width:768px){
+
+h1{
+font-size:40px;
+}
+
+.sticker-container img{
+width:160px;
+}
+
+.main-text{
+font-size:18px;
+}
+
+.letter{
+font-size:20px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🥺 I'm Sorry Ram garu ❤️</h1>
+
+<p class="main-text">
+
+Ram garu,
+
+<br><br>
+
+I know I made mistakes and hurt you.
+
+I never wanted to make you sad.
+
+You are the most special person in my life.
+
+Every moment with you means the world to me.
+
+I truly regret my mistakes and hope you can forgive me.
+
+</p>
+
+<div class="sticker-container">
+
+<img src="https://media.tenor.com/MNA_QTXY7RcAAAAi/tkthao219-bubududu.gif">
+
+<img src="https://media.tenor.com/qjKNkZZlF-4AAAAi/bubu-dudu-sseeyall.gif">
+
+</div>
+
+<div class="envelope-container">
+
+<div class="envelope" onclick="openEnvelope()">
+💌
+</div>
+
+<h2 id="envelopeText">
+Click the Love Letter 💌
+</h2>
+
+</div>
+
+<div id="letterContent">
+
+<p class="letter">
+
+❤️ My Dearest Ram garu ❤️
+
+I never wanted to hurt you.
+
+Seeing you upset hurts me too.
+
+You are my comfort,
+and my favorite person.
+
+I am truly sorry for my mistakes.
+
+Please forgive me and allow me
+to make things right.
+
+<br><br>
+
+🌹 I promise to be better,
+listen better,
+and love you even more. 🌹
+
+<br><br>
+
+🐼❤️ You mean everything to me ❤️🐼
+
+</p>
+
+</div>
+
+</div>
+
+<script>
+
+function openEnvelope(){
+
+document.getElementById("letterContent").style.display="block";
+
+document.getElementById("envelopeText").innerHTML =
+"❤️ My Heart Is Open For You ❤️";
+
+}
+
+function createHeart(){
+
+let heart=document.createElement("div");
+
+heart.className="heart";
+
+heart.innerHTML="❤️";
+
+heart.style.left=Math.random()*100+"vw";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},6000);
+
+}
+
+setInterval(createHeart,300);
+
+</script>
+
+</body>
+</html>

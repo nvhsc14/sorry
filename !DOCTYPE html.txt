@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>I'm Sorry ❤️</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+text-align:center;
+overflow:hidden;
+}
+
+.container{
+padding:30px;
+}
+
+h1{
+font-size:60px;
+color:white;
+}
+
+p{
+font-size:22px;
+color:white;
+max-width:700px;
+margin:auto;
+line-height:1.8;
+}
+
+img{
+width:180px;
+margin:15px;
+border-radius:20px;
+}
+
+button{
+padding:15px 30px;
+font-size:20px;
+background:#ff4d6d;
+color:white;
+border:none;
+border-radius:30px;
+cursor:pointer;
+margin-top:20px;
+}
+
+#message{
+display:none;
+margin-top:20px;
+}
+
+.heart{
+position:absolute;
+color:red;
+font-size:25px;
+animation:float 6s linear infinite;
+}
+
+@keyframes float{
+0%{
+transform:translateY(100vh);
+}
+100%{
+transform:translateY(-100px);
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🥺 I'm Sorry My Love ❤️</h1>
+
+<img src="https://media.tenor.com/UsLxLx6vib4AAAAi/dudu.gif">
+
+<img src="https://media.tenor.com/TM3u2L8uVJQAAAAi/bubu.gif">
+
+<p>
+
+My Love,
+
+I know I made mistakes and hurt you.
+
+I never wanted to make you sad.
+
+You are the most special person in my life.
+
+Every moment with you means the world to me.
+
+I truly regret my mistakes and hope you can forgive me.
+
+I love you more than words can express. ❤️
+
+</p>
+
+<button onclick="showMessage()">
+Click Here ❤️
+</button>
+
+<p id="message">
+🌹 I promise to be better and cherish you every day. Will you forgive me? ❤️🥺
+</p>
+
+</div>
+
+<script>
+
+function showMessage(){
+document.getElementById("message").style.display="block";
+}
+
+function createHeart(){
+
+let heart=document.createElement("div");
+
+heart.className="heart";
+
+heart.innerHTML="❤️";
+
+heart.style.left=Math.random()*100+"vw";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},6000);
+
+}
+
+setInterval(createHeart,300);
+
+</script>
+
+</body>
+</html>
